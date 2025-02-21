@@ -1,4 +1,4 @@
-# Welcome to the Library Protocol 🏠
+# Welcome to Library Protocol 🏠
 
 We are building a network of libraries that live beyond borders, where you can access books everywhere you go on planet earth, and perhaps mars if we get there😉😉
 
