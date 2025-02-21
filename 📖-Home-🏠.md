@@ -11,9 +11,9 @@ A world where everyone can discover and access books from anywhere, at any time.
 To connect minds, unite book lovers and library owners.
 
 # 🎯 Who Is Library Protocol For?
-📖** Readers & Learners** – Individuals hungry for knowledge, from casual readers to avid learners and researchers.
+📖**Readers & Learners** – Individuals hungry for knowledge, from casual readers to avid learners and researchers.
 
-📚 **Book Enthusiasts **– Owners of physical or digital books who want to share their collections and make knowledge accessible.
+📚 **Book Enthusiasts** – Owners of physical or digital books who want to share their collections and make knowledge accessible.
 
 🏛 **Libraries & Archives** – Institutions seeking to digitize their offerings and extend their reach globally.
 
