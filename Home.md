@@ -1,1 +1,2 @@
-Welcome to the LibraryProtocol wiki!
+Welcome to the Library Protocol wiki!
+
